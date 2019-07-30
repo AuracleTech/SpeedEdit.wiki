@@ -1,5 +1,5 @@
 ### Commands | Description | Permsission
-Define Selection Zone Permission : speededit.use
+Define selection zone permission : speededit.use
 * /Hammer | Give the Speed Edit tool | speededit.hammer
 * /Pos1 | Set the first selection zone position under your character | speededit.use
 * /Pos2 | Set the second selection zone position under your character | speededit.use
