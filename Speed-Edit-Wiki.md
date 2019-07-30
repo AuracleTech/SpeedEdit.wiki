@@ -11,4 +11,4 @@ If you need any other command just create an issue in the issue tab, I will try 
 
 _**Thank you**_
 
-A little help would help too, I work at home and I'm poor as fuck honestly lmao : [Paypal Donation Link](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=VirgilFabre%40outlook.com&currency_code=USD&source=url)
+A little help would help too, I work at home and I'm poor as freak honestly lmao : [Paypal Donation Link](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=VirgilFabre%40outlook.com&currency_code=USD&source=url)
