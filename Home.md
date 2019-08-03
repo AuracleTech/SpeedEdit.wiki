@@ -1,3 +1,5 @@
+# Speed Edit Wiki
+
 ### Commands | Description | Permsission
 Define selection zone permission : speededit.use
 * /Hammer | Give the Speed Edit tool | speededit.hammer
