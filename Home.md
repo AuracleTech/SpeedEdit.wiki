@@ -8,7 +8,7 @@ Define selection zone permission : **speededit.use**
 * **/Undo [Amount]** `Undo your last SpeedEdit action` **speededit.undo**
 * **/Redo [Amount]** `Redo your last SpeedEdit action` **speededit.redo**
 * **/Copy** `Put in the clipboard the selected region` **speededit.copy**
-* **/Paste** `Paste the clipboard to the location of the player` **speededit.paste**
+* **/Paste** `Paste the clipboard to the player's location` **speededit.paste**
 * **/Move Amount** `Move a whole region the direction you're looking` **speededit.move**
 * **/Pos1** `Set the first selection zone position under your feets` **speededit.use**
 * **/Pos2** `Set the second selection zone position under your feets` **speededit.use**
