@@ -14,7 +14,7 @@ Define selection zone permission : **speededit.use**
 * **/Pos2** `Set the second selection zone position under your feets` **speededit.use**
 * **/Set Material** `Fill the selected zone to the material` **speededit.set**
 * **/Walls Material** `Create a wall of the selected zone` **speededit.walls**
-* **/Outline Material** `Create a empty shell of the selected zone` **speededit.skeleton**
+* **/Outline Material** `Create a empty shell of the selected zone` **speededit.outline**
 * **/Skeleton Material** `Create a skeleton of the selected zone` **speededit.skeleton**
 * **/Replace Material** `Replace blocks that isn't air to the material` **speededit.replace**
 * **/Replace Material Material** `Replace blocks in the zone from a material to another` **speededit.replace**
