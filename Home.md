@@ -3,9 +3,8 @@
 Quick video of SpeedEdit in action https://www.youtube.com/watch?v=l87NrtqY66A
 
 ### **Command** `Description` **Permission**
-Admin spy other commands permission : **speededit.spy**
-
-Define selection zone permission : **speededit.use**
+* Admin spy other commands permission : **speededit.spy**
+* Define selection zone permission : **speededit.use**
 * **/Hammer** `Give the Amazing Speed Edit tool` **speededit.hammer**
 * **/Expand Amount** `Expand the region the direction you're looking` **speededit.expand**
 * **/Undo [Amount]** `Undo your last SpeedEdit action` **speededit.undo**
