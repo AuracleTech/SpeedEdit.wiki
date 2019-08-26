@@ -2,12 +2,12 @@
 
 ### **Command** `Description` **Permission**
 Define selection zone permission : **speededit.use**
-* **/Hammer** `Give the Speed Edit tool` **speededit.hammer**
-* **/Pos1** `Set the first selection zone position under your character` **speededit.use**
-* **/Pos2** `Set the second selection zone position under your character` **speededit.use**
-* **/Set Material** `Set the selected zone to the material` **speededit.set**
-* **/Replace Material** `Set all blocks that isn't air in the selected zone to the material` **speededit.replace**
-* **/Replace Material Material** `Replace all blocks in the selected zone from a material to another one` **speededit.replace**
+* **/Hammer** `Give the Amazing Speed Edit tool` **speededit.hammer**
+* **/Pos1** `Set the first selection zone position under your feets` **speededit.use**
+* **/Pos2** `Set the second selection zone position under your feets` **speededit.use**
+* **/Set Material** `Fill the selected zone to the material` **speededit.set**
+* **/Replace Material** `Replace all blocks that isn't air to the material` **speededit.replace**
+* **/Replace Material Material** `Replace all blocks in the zone from a material to another` **speededit.replace**
 
 If you need any other command just create an issue in the issue tab, I will try to make it asap.
 ***
