@@ -5,8 +5,8 @@ Admin spy other commands permission : **speededit.spy**
 Define selection zone permission : **speededit.use**
 * **/Hammer** `Give the Amazing Speed Edit tool` **speededit.hammer**
 * **/Expand Amount** `Expand the region the direction you're looking` **speededit.expand**
-* **/Undo [Amount]** `Undo the last SpeedEdit action` **speededit.undo**
-* **/Redo [Amount]** `Redo the last SpeedEdit action` **speededit.redo**
+* **/Undo [Amount]** `Undo your last SpeedEdit action` **speededit.undo**
+* **/Redo [Amount]** `Redo your last SpeedEdit action` **speededit.redo**
 * **/Copy** `Put in the clipboard the selected region` **speededit.copy**
 * **/Paste** `Paste the clipboard to the location of the player` **speededit.paste**
 * **/Move Amount** `Move a whole region the direction you're looking` **speededit.move**
