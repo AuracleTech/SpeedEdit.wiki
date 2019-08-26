@@ -23,4 +23,6 @@ Define selection zone permission : **speededit.use**
 ### If using Core Protect Plugin
 * **/Log** `Enter in database all the selected region as new placed blocks` **speededit.log**
 
+https://www.youtube.com/watch?v=l87NrtqY66A
+
 If you need any other command just create an issue in the issue tab, I will try to make it asap.
