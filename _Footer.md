@@ -1,4 +1,4 @@
-_**Thank you a lot for using SpeedEdit**_
+_**Thank you for using SpeedEdit**_
 
 Auracle#1001
 
